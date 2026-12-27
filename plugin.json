@@ -1,0 +1,46 @@
+{
+  "name": "Organz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Orgz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ORGANZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Voice"
+    },
+    {
+      "parameter": 2,
+      "label": "Organ"
+    },
+    {
+      "parameter": 1,
+      "label": "Dry"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Mod"
+    },
+    {
+      "parameter": 4,
+      "label": "Click"
+    },
+    {
+      "parameter": 8,
+      "label": "Drive"
+    }
+  ],
+  "file32": "VST/organz-arm32.so",
+  "file64": "VST/organz-arm64.so",
+  "description": "Polyphonic 60s tonewheel, pipe and combo organ effect for standalone MPCs: nine voiced organ registrations (Fat & Full, Jazz, Gospel, Classic Rock, Bottom End, Octaves, Cathedral, Combo 60s and Bell Organ) built on a low-latency polyphonic harmonic drawbar bank. Dry and Organ levels, preset-voiced Mod and Click controls, bypass, plus Tone, Drive, Rotary, Attack, Sustain, Spread and a BENT circuit-bending page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

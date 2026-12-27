@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "organz",
+  "kind": "effect",
+  "style": "pitch-vocal",
+  "family": "Mod",
+  "tags": ["organ", "tonewheel", "drawbar", "rotary", "polyphonic", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "pitch-shifter", "chorus", "stereo"],
+  "vst3": "Fx|Pitch Shift|Modulation"
+}
